@@ -1,0 +1,23 @@
+{
+  "name": "hw8",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Roman V",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "cy:cinema": "cypress run --spec cypress/e2e/cinema.cy.js --record --key bfff05c2-bee1-4528-af42-623fc76a6c8c",
+    "cy:cinema2": "cypress run --spec cypress/e2e/cinema2.cy.js --record --key bfff05c2-bee1-4528-af42-623fc76a6c8c",
+    "cy:cinema-paralel": "npm run cy:cinema -- --group cinema & npm run cy:cinema2 -- --group cinema2",
+    "cy:cinema:chrome": "cypress run --browser chrome --spec cypress/e2e/cinema.cy.js --record --key bfff05c2-bee1-4528-af42-623fc76a6c8c",
+    "cy:cinema2:edge": "cypress run --browser edge --spec cypress/e2e/cinema2.cy.js --record --key bfff05c2-bee1-4528-af42-623fc76a6c8c",
+    "cy:cinema-paralel:cross": "npm run cy:cinema --browser chrome -- --group cinema & npm run cy:cinema2 --browser edge -- --group cinema2",
+    "cy:cinema-paralel:cross:folder1": "npm run cypress run --spec cypress/e2e/1/cinema.cy.js --browser chrome -- --group cinema & npm run cypress run --spec cypress/e2e/1/cinema2.cy.js --browser edge -- --group cinema2",
+    "cy:cinema-paralel:cross:folder2": "npm run cypress run --spec cypress/e2e/2/cinema2.cy.js --browser chrome -- --group cinema & npm run cypress run --spec cypress/e2e/2/cinema.cy.js --browser edge -- --group cinema2",
+    "cy:cinema-paralel:cross:folders": "npm run cy:cinema-paralel:cross:folder1 -- --group cinema & npm run cy:cinema-paralel:cross:folder2 -- --group cinema2",
+  },
+  "dependencies": {
+    "cypress": "^15.13.1"
+  }
+}

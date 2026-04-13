@@ -1,0 +1,24 @@
+{
+  "admins":[
+    {
+      "path": "https://qamid.tmweb.ru/admin/",
+      "login": "qamid@qamid.ru",
+      "pass": "qamid"
+    },
+    {
+      "path": "https://qamid.tmweb.ru/admin123/",
+      "login": "qamid@qamid.ru",
+      "pass": "qamid"
+    }
+  ],
+  "seats":[
+    {
+      "row":2,
+      "seat":2
+    },
+    {
+      "row":2,
+      "seat":3
+    }
+  ]
+}
